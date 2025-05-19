@@ -1,17 +1,22 @@
-Welcome to the LLM-Assisted-Network-Packet-Analyzer-for-Anomaly-Detection-in-Telecom-Traffic wiki!
-This Python script analyzes a .pcap file (packet capture) using Scapy and logs basic details of each IP packet into a text file. 
+LLM-Assisted Telecom Packet Analyzer (Rule-Based Version)
 
-Here's what it does, briefly:
-Reads the packet capture file (capture.pcap).
-Filters out non-IP packets.
-For each IP packet, it extracts:
-Source IP address
-Destination IP address
-Protocol number
-Timestamp (converted to human-readable time)
-Packet length
-TCP flags (if it's a TCP packet)
-Logs this info into packet_log.txt, one line per packet.
-Prints how many packets were processed.
+What I Built
+A complete tool that:
+- Captures `.pcap` network traffic using **Scapy**
+- Parses logs to extract useful metadata (IP, protocol, flags, length, timestamps)
+- Analyzes each packet using a **custom rule-based engine** — no cloud or LLM dependency
+- Presents results via a clean and interactive **Streamlit** dashboard
 
-This script is useful for getting a simple summary of traffic in a .pcap file.
+Tech Stack
+- Python 
+- Scapy
+- Streamlit
+
+Key Features
+- Works **offline** — no need for OpenAI API or internet
+- Can explain typical network behaviors: TCP SYN, UDP, ICMP, DNS traffic, etc.
+- Easily extendable for live traffic capture or real-time analysis
+- Great for telecom students, researchers, and anyone working with network traffic
+
+Why It Matters
+This tool demonstrates how basic AI reasoning and telecom protocol knowledge can be combined to improve network visibility and diagnostic efficiency. It’s a stepping stone toward AI-driven **6G network intelligence**.
