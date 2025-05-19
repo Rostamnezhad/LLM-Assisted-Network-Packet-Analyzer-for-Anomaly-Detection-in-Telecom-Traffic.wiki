@@ -1,4 +1,4 @@
-LLM-Assisted Telecom Packet Analyzer (Rule-Based Version)
+LLM-Assisted Network Packet Analyzer (Rule-Based Version)
 
 What I Built
 A complete tool that:
